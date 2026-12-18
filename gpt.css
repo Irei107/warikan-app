@@ -1,0 +1,135 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 21px;
+    margin-top: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+#groupNameDisplay {
+    display: inline-block;
+    min-width: 250px;
+    padding: 12px 18px;
+    margin-top: 15px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.2);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 250px;
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 10px;
+    background: rgba(255,255,255,0.9);
+    color: #333;
+    font-size: 15px;
+}
+
+button {
+    height: 45px;
+    padding: 0 22px;
+    border: none;
+    border-radius: 10px;
+    background: #ffcf70;
+    color: #49356c;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.08);
+}
+
+.group-name, .member-input, .payment-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+ul {
+    background: rgba(255,255,255,0.15);
+    border-radius: 12px;
+    padding: 15px 35px;
+    min-height: 45px;
+}
+
+li {
+    padding: 8px 0;
+}
+
+li button {
+    margin-left: 12px;
+    height: 30px;
+    background: #ff8c9b;
+    color: white;
+    padding: 0 12px;
+}
+
+#paymentButton {
+    background: #76e0c1;
+    color: #24594b;
+}
+
+#calculateButton {
+    background: #ffcf70;
+    height: 52px;
+    font-size: 17px;
+}
+
+#resultList {
+    background: rgba(255,255,255,0.25);
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .group-name, .member-input, .payment-input {
+        flex-wrap: wrap;
+    }
+
+    input, select {
+        max-width: 100%;
+    }
+}

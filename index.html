@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <title>割り勘アプリ</title>
+    <link rel="stylesheet" href="gpt.css">
+</head>
+<body>
+    <h1>割り勘アプリ</h1>
+   
+    <h2>グループ名</h2>
+    <div class="group-name">
+        <input type="text" id="group-name" placeholder="グループ名を入力">
+        <button id="confirmButton">決定</button>
+    </div>
+
+    <p id="groupNameDisplay"></p>
+    
+    <div class="card">
+    
+
+        <h2>メンバー登録</h2>
+
+        <div class="member-input">
+            <input type="text" id="nameInput" placeholder="メンバー名">
+            <button id="addButton">追加</button>
+            
+        </div>
+        
+        
+        <h2>メンバー一覧</h2>
+        <ul id="nameListDisplay">
+
+    </div>
+
+        
+        
+    </ul>
+    
+   <div class="card">
+        <h2>支払情報</h2>
+        
+        <div class="information">
+            <div class="payment-input">
+                <select  id="payerInput">
+                    <option value="">支払った人を選択</option>
+                </select>
+                <input type="number" id="moneyInput" placeholder="金額">
+            </div>
+            
+            <button id="paymentButton">支払い登録</button>
+        </div>
+
+        
+        <h2>現在の支払い登録</h2>
+        <ul id="paymentListDisplay"></ul>
+    </div>
+
+
+    <h2>割り勘計算</h2>
+    <button id="calculateButton">割り勘を計算</button>
+
+    <h2>計算結果</h2>
+    <ul id="resultList"></ul>
+    <script src="gpt.js"></script>
+
+    
+    
+
+</body>
+</html>
